@@ -1,0 +1,189 @@
+{
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 265KF",
+    "cores_logical": 20,
+    "cores_physical": "20",
+    "ram_gb": "31.6",
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.4.4",
+    "pymunk": "7.2.0",
+    "torch_available": false,
+    "process": "single process, one run at a time, headless, no logging of metrics"
+  },
+  "steps": 10000,
+  "repeats": 3,
+  "systems": {
+    "ANN": {
+      "state_numbers_controller": 163,
+      "state_numbers_agent_total": 189,
+      "files": 1,
+      "numeric_literals_not_0_1": 184,
+      "runs": [
+        {
+          "steps": 10000,
+          "seed": 0,
+          "total_ms_per_step": 0.10728508000029251,
+          "agent_ms_per_step": 0.08375699010794051,
+          "environment_ms_per_step": 0.023528089892352,
+          "energy_end": 27.035717330858382
+        },
+        {
+          "steps": 10000,
+          "seed": 1,
+          "total_ms_per_step": 0.10645369999692775,
+          "agent_ms_per_step": 0.08265076021198184,
+          "environment_ms_per_step": 0.02380293978494592,
+          "energy_end": 28.985854129710848
+        },
+        {
+          "steps": 10000,
+          "seed": 2,
+          "total_ms_per_step": 0.10324338999926112,
+          "agent_ms_per_step": 0.08009689000318758,
+          "environment_ms_per_step": 0.023146499996073544,
+          "energy_end": 27.41533236419899
+        }
+      ],
+      "total_ms_per_step_mean": 0.10566072333216046,
+      "total_ms_per_step_min": 0.10324338999926112,
+      "total_ms_per_step_max": 0.10728508000029251,
+      "agent_ms_per_step_mean": 0.08216821344103664,
+      "agent_ms_per_step_min": 0.08009689000318758,
+      "agent_ms_per_step_max": 0.08375699010794051,
+      "environment_ms_per_step_mean": 0.023492509891123822,
+      "environment_ms_per_step_min": 0.023146499996073544,
+      "environment_ms_per_step_max": 0.02380293978494592,
+      "calls_per_step_in_agent_update": 624.4133333333333
+    },
+    "ANN_SOFT_SATED_V3_1": {
+      "state_numbers_controller": 163,
+      "state_numbers_agent_total": 197,
+      "files": 1,
+      "numeric_literals_not_0_1": 246,
+      "runs": [
+        {
+          "steps": 10000,
+          "seed": 0,
+          "total_ms_per_step": 0.11290273999911733,
+          "agent_ms_per_step": 0.08911978001706303,
+          "environment_ms_per_step": 0.02378295998205431,
+          "energy_end": 28.789866372726053
+        },
+        {
+          "steps": 10000,
+          "seed": 1,
+          "total_ms_per_step": 0.11558291999972425,
+          "agent_ms_per_step": 0.09165347989182919,
+          "environment_ms_per_step": 0.02392944010789506,
+          "energy_end": 26.941319502343294
+        },
+        {
+          "steps": 10000,
+          "seed": 2,
+          "total_ms_per_step": 0.11846009000437334,
+          "agent_ms_per_step": 0.09429961992427707,
+          "environment_ms_per_step": 0.024160470080096273,
+          "energy_end": 29.434160208101247
+        }
+      ],
+      "total_ms_per_step_mean": 0.11564858333440498,
+      "total_ms_per_step_min": 0.11290273999911733,
+      "total_ms_per_step_max": 0.11846009000437334,
+      "agent_ms_per_step_mean": 0.09169095994438976,
+      "agent_ms_per_step_min": 0.08911978001706303,
+      "agent_ms_per_step_max": 0.09429961992427707,
+      "environment_ms_per_step_mean": 0.023957623390015215,
+      "environment_ms_per_step_min": 0.02378295998205431,
+      "environment_ms_per_step_max": 0.024160470080096273,
+      "calls_per_step_in_agent_update": 688.25
+    },
+    "SNN": {
+      "state_numbers_controller": 1860,
+      "state_numbers_agent_total": 1884,
+      "files": 1,
+      "numeric_literals_not_0_1": 132,
+      "runs": [
+        {
+          "steps": 10000,
+          "seed": 0,
+          "total_ms_per_step": 0.15303112999536098,
+          "agent_ms_per_step": 0.13038056974182838,
+          "environment_ms_per_step": 0.022650560253532605,
+          "energy_end": 29.69322428688778
+        },
+        {
+          "steps": 10000,
+          "seed": 1,
+          "total_ms_per_step": 0.16132116999942808,
+          "agent_ms_per_step": 0.13790717968950048,
+          "environment_ms_per_step": 0.023413990309927614,
+          "energy_end": 20.698040900975858
+        },
+        {
+          "steps": 10000,
+          "seed": 2,
+          "total_ms_per_step": 0.15919197999755852,
+          "agent_ms_per_step": 0.1362436999566853,
+          "environment_ms_per_step": 0.022948280040873216,
+          "energy_end": 20.214115383388688
+        }
+      ],
+      "total_ms_per_step_mean": 0.15784809333078254,
+      "total_ms_per_step_min": 0.15303112999536098,
+      "total_ms_per_step_max": 0.16132116999942808,
+      "agent_ms_per_step_mean": 0.13484381646267138,
+      "agent_ms_per_step_min": 0.13038056974182838,
+      "agent_ms_per_step_max": 0.13790717968950048,
+      "environment_ms_per_step_mean": 0.023004276868111146,
+      "environment_ms_per_step_min": 0.022650560253532605,
+      "environment_ms_per_step_max": 0.023413990309927614,
+      "calls_per_step_in_agent_update": 667.1733333333333
+    },
+    "BIO_DUAL_FAST_COMPARE": {
+      "state_numbers_controller": 15745,
+      "state_numbers_agent_total": 15807,
+      "files": 18,
+      "numeric_literals_not_0_1": 1213,
+      "runs": [
+        {
+          "steps": 10000,
+          "seed": 0,
+          "total_ms_per_step": 1.3798094099969602,
+          "agent_ms_per_step": 1.3528423496522008,
+          "environment_ms_per_step": 0.026967060344759375,
+          "energy_end": 29.91875672003672
+        },
+        {
+          "steps": 10000,
+          "seed": 1,
+          "total_ms_per_step": 1.3565597900014836,
+          "agent_ms_per_step": 1.3297600802092346,
+          "environment_ms_per_step": 0.026799709792248903,
+          "energy_end": 26.448656532020312
+        },
+        {
+          "steps": 10000,
+          "seed": 2,
+          "total_ms_per_step": 1.334718730003806,
+          "agent_ms_per_step": 1.3075494198768864,
+          "environment_ms_per_step": 0.0271693101269193,
+          "energy_end": 26.209898837886527
+        }
+      ],
+      "total_ms_per_step_mean": 1.35702931000075,
+      "total_ms_per_step_min": 1.334718730003806,
+      "total_ms_per_step_max": 1.3798094099969602,
+      "agent_ms_per_step_mean": 1.3300506165794406,
+      "agent_ms_per_step_min": 1.3075494198768864,
+      "agent_ms_per_step_max": 1.3528423496522008,
+      "environment_ms_per_step_mean": 0.026978693421309194,
+      "environment_ms_per_step_min": 0.026799709792248903,
+      "environment_ms_per_step_max": 0.0271693101269193,
+      "calls_per_step_in_agent_update": 16654.433333333334,
+      "tectum_synapse_objects_unused": 108,
+      "state_numbers_in_unused_tectum_synapses": 1404
+    }
+  },
+  "state_count_note": "state counts recomputed 2026-10-31: numbers are counted per reference (shared number objects were previously counted once)"
+}

@@ -1,0 +1,12 @@
+{
+  "benchmark_frogs_same_as_snapshot": false,
+  "benchmark_frogs_latest_mtime": "2026-04-21T17:19",
+  "snapshot_archive": {
+    "archive": "Frog-exp_pre_reserved_ann_snn_tested.zip",
+    "archive_file_mtime": "2026-04-19T22:59",
+    "entry_timestamps": [
+      "2026-04-18T22:29"
+    ]
+  },
+  "cleanup_report": "frog_predator_cleanup_report_20260426.md: BIO packages had unused branches removed on 2026-04-26"
+}
